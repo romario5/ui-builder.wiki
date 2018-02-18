@@ -30,5 +30,5 @@ After registration we can render our UI in any place we want, storing a link to 
 
 Example of UI usage:
 ```
-var layout = UI('Main layout').renderTo('body');'Main layout').renderTo('body');I('Main layout').renderTo('body');
+var layout = UI('Main layout').renderTo('body');
 ```
