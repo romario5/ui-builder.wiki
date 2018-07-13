@@ -3,7 +3,7 @@ Each logical element can be presented as separate block. You may call it "compon
 UI schemes are registered just once. After registration any scheme can be used to build some interface, in another words - rendered. And it can be rendered as many time as you want in any place you want. Also it can be rendered automatically if you working with arrays/objects of data.
 
 Example of UI sheme registration:
-```
+```JS
     UI.register({
         // UI name
         name : 'Main layout',
