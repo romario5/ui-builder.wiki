@@ -29,6 +29,6 @@ In the example above we registered new UI with name "Main layout". After registr
 After registration we can render our UI in any place we want, storing a link to the newly created instance.
 
 Example of UI usage:
-```
+```JS
 var layout = UI('Main layout').renderTo('body');
 ```
