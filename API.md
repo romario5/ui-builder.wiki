@@ -1,11 +1,11 @@
 # UI Builder API
 
 ## Global helpers
-[Reset CSS rendering.](Reset CSS rendering.)
-[CSRF token](CSRF token)
-[Framework settings](Framework settings)
+* [Reset CSS rendering.](http://ui-builder.net)
+* [CSRF token](http://ui-builder.net)
+* [Framework settings](http://ui-builder.net)
 
 ## Scheme elements
-[UI methods](UI methods)
-[Instance methods](Instance methods)
-[Elements methods](Elements methods)
+* [UI methods](http://ui-builder.net)
+* [Instance methods](http://ui-builder.net)
+* [Elements methods](http://ui-builder.net)
