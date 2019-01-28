@@ -19,7 +19,7 @@ Example of UI sheme registration:
         },
     
         // Initialization.
-        onrender : function(inst, params){
+        onRender(inst, params){
             // Some actions here...
         }
     });
