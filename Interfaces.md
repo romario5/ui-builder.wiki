@@ -21,7 +21,7 @@ console.log(inst.isImplementationOf('Input field');
 ```
 
 Also interfaces can be used as dependencies for the UI scheme elements.
-In the example below the `searchInput` element must implement `Input field` interface.
+In the example below the `login` and `pass` elements must implement `Input field` interface.
 If any element don't have necessary methods the exception will be thrown with corresponding error message.
 This will be works only with inclusions or child UI.
 ``` JS
