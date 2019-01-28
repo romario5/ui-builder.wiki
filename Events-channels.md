@@ -2,7 +2,8 @@ Events channels are used to link few UI thogether and communicate through events
 To create or get existing channel use next syntax:
 
 ``` JS 
-// Using EventsChannel function from the global (window) context or from the global UI object.
+// Using EventsChannel function from the global (window) context or from the 
+// global UI object.
 let channel = EventsChannel('products');
 ```
 
