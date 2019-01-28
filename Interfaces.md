@@ -13,7 +13,7 @@ Interface.register('Input field', [
 In the example above a new interface with name "Input field" was created. The first parameter is the name of the interface and the secont contains an array with methods signatures that UI instance must contain to implement this interface.
 
 There is no need to define explicitly that UI implements some interface - it will be done automatically.
-To check UI instance implements some interface call `isImplementationOf(interfaceName)` method on the UI or its instance:
+To check that UI instance implements some interface call `isImplementationOf(interfaceName)` method on the UI or its instance:
 ``` JS
 let inst = UI('Advanced input').render();
 // Checking that instance implements some interface.
