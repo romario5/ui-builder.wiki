@@ -16,7 +16,7 @@ There is no need to define explicitly that UI implements some interface - it wil
 All that you need is to call `isImplementationOf(interfaceName)` method on the UI or its instance:
 ``` JS
 let inst = UI('Advanced input').render();
-console.log(inst.isImplementationOf('Input field'); // true
+console.log(inst.isImplementationOf('Input field');
 ```
 
 Also interfaces can be used as dependencies for the UI scheme elements.
