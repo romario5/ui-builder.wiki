@@ -21,3 +21,5 @@ To trigger event of handle it use common methods: `triggerEvent(eventName, ...ar
 ajax.send(response => channel.triggerEvent('create', response));
 channel.on('create', data => list.addNewProduct(data));
 ```
+
+**IMPORTANT!** No matter whet will be first channel: creation or getting by name, anywhere the result will be trigger and handles events from one channel, so just don't care about this.
