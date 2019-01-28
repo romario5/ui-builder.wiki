@@ -19,7 +19,8 @@ To trigger event of handle it use common methods: `triggerEvent(eventName, ...ar
 // Product form.
 ajax.send(response => channel.triggerEvent('update', response));
 
-// Products list subscribes to product changes to update corresponding list item with new data.
+// Products list subscribes to product changes to update 
+// corresponding list item with new data.
 channel.on('update', data => list.addNewProduct(data));
 ```
 
