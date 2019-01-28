@@ -42,3 +42,4 @@ UI.register({
 });
 ```
 
+IMPORTANT! Interfaces checking will works only if development mode is enabled. Otherwise no checks will be done in order to improve performance. To disable development mode use next line of code: `UI.enableDevMode(false)`.
