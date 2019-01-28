@@ -12,6 +12,12 @@ let channel = new UI.EventsChannel('products');
 ```
 
 Any UI can retrieve channel using static `getByName(name)` method:
+``` JS
+let channel = EventsChannel.getByName('products');
 ```
-JS let channel = EventsChannel.getByName('products');
+
+To trigger event of handle it use common methods: `triggerEvent(eventName, ...args)` and `on(eventName, handler)`:
+``` JS
+ajax.send(response => channel.triggerEvent('create', response));
+channel.on('create', data => list.addNewProduct(data));
 ```
