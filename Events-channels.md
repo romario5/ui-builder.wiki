@@ -1,12 +1,17 @@
 Events channels are used to link few UI thogether and communicate through events dispatching.
 To create channel use next syntax:
 
-`// Using EventsChannel constructor from the global (window) context.`
-`let channel = new EventsChannel('products');`
+``` JS 
+// Using EventsChannel constructor from the global (window) context.
+let channel = new EventsChannel('products');
+```
 
-`// Or using EventsChannel from the global UI object.`
-`let channel = new UI.EventsChannel('products');`
-
+``` JS
+// Or using EventsChannel from the global UI object.
+let channel = new UI.EventsChannel('products');
+```
 
 Any UI can retrieve channel using static `getByName(name)` method:
-`let channel = EventsChannel.getByName('products');`
+```
+JS let channel = EventsChannel.getByName('products');
+```
