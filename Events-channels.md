@@ -4,9 +4,7 @@ To create channel use next syntax:
 ``` JS 
 // Using EventsChannel constructor from the global (window) context.
 let channel = new EventsChannel('products');
-```
 
-``` JS
 // Or using EventsChannel from the global UI object.
 let channel = new UI.EventsChannel('products');
 ```
