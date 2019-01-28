@@ -1,17 +1,9 @@
 Events channels are used to link few UI thogether and communicate through events dispatching.
-To create channel use next syntax:
+To create or get existing channel use next syntax:
 
 ``` JS 
-// Using EventsChannel constructor from the global (window) context.
-let channel = new EventsChannel('products');
-
-// Or using EventsChannel from the global UI object.
-let channel = new UI.EventsChannel('products');
-```
-
-Any UI can retrieve channel using static `getByName(name)` method:
-``` JS
-let channel = EventsChannel.getByName('products');
+// Using EventsChannel function from the global (window) context or from the global UI object.
+let channel = EventsChannel('products');
 ```
 
 To trigger event of handle it use common methods: `triggerEvent(eventName, ...args)` and `on(eventName, handler)`:
@@ -24,4 +16,4 @@ ajax.send(response => channel.triggerEvent('update', response));
 channel.on('update', data => list.updateProduct(data));
 ```
 
-**IMPORTANT!** No matter what will be first: channel creation or getting by name, anywhere the result will be trigger and handles events from one channel, so just don't care about this.
+**IMPORTANT!** No matter where channel will be created - all instances will reference to the single channel.
