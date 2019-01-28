@@ -21,7 +21,7 @@ ajax.send(response => channel.triggerEvent('update', response));
 
 // Products list subscribes to product changes to update 
 // corresponding list item with new data.
-channel.on('update', data => list.addNewProduct(data));
+channel.on('update', data => list.updateProduct(data));
 ```
 
 **IMPORTANT!** No matter what will be first: channel creation or getting by name, anywhere the result will be trigger and handles events from one channel, so just don't care about this.
