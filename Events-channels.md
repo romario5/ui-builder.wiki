@@ -7,7 +7,7 @@ To create or get existing channel use next syntax:
 let channel = EventsChannel('products');
 ```
 
-To trigger event of handle it use common methods: `triggerEvent(eventName, ...args)` and `on(eventName, handler)`:
+To trigger event or handle it use common methods: `triggerEvent(eventName, ...args)` and `on(eventName, handler)`:
 ``` JS
 // Product form.
 ajax.send(response => channel.triggerEvent('update', response));
