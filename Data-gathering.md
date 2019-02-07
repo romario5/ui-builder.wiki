@@ -28,7 +28,7 @@ The few important things you should know about gathering:
 - Elements with child UI will retun array (only if children have name attribute).
 - Gathering logic can be overridden using `onGather(inst, data, event)` event handler.
 
-For example the input field can in the example above can be replaced with single instance inclusion that can be a kind of custom input field component:
+For example the input field, in the example above, can be replaced with single instance inclusion that can be a kind of custom input field component:
 ``` JS
 UI.register({
     name: 'Input',
