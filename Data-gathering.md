@@ -1,4 +1,4 @@
-Data gathering allows to collect data from the element and all nested elemtns or instances.
+Data gathering allows to collect data from the element and all nested elements or instances.
 To gather data call `gatherData(compact)` method on any element:
 ``` JS
 let data = inst.wrap.gatherData();
