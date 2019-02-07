@@ -18,7 +18,7 @@ UI.register({
     },
     onRender(inst) {
         // The output will be like {"login":"qwerty","pass":"123456"}
-        console.log(inst.wrap.gatherData);
+        console.log(inst.wrap.gatherData());
     }
 });
 ```
