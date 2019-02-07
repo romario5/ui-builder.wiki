@@ -24,7 +24,7 @@ UI.register({
 ```
 
 The few important things you should know about gathering:
-- To gather data from the element it must have name attribute even if it not an input or textarea.
+- To gather data from the element (or child elements or instances) it must have name attribute even if it not an input or textarea.
 - Elements with child UI will retun array (only if children have name attribute).
 - Gathering logic can be overrided using `onGather(inst, data, event)` event handler.
 
